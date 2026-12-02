@@ -1,14 +1,14 @@
-<!--MYCC-PORTFOLIO-META:%7B%22v%22%3A3%2C%22github%22%3A%22mycc-russ%22%2C%22name%22%3A%22Russ%20Munisteri%22%2C%22email%22%3A%22russ.munisteri%40mycomputercareer.edu%22%2C%22linkedin%22%3A%22linkedin.com%2Fin%2Fmunruss%22%2C%22resume%22%3A%22%22%2C%22bio%22%3A%22Motivated%20and%20dependable%20entry%20level%20IT%20candidate%20with%20strong%20problem%20solving%20skills%20and%20a%20solid%20foundation%20in%20computer%20hardware%2C%20software%2C%20and%20basic%20networking.%20Experienced%20in%20helping%20others%20fix%20technical%20issues%20and%20quick%20to%20learn%20new%20systems%20and%20tools.%20Seeking%20a%20help%20desk%20or%20IT%20support%20role%20to%20provide%20reliable%20customer%20service%20and%20keep%20daily%20operations%20running%20smoothly.%22%2C%22themeIdx%22%3A0%2C%22skills%22%3A%5B%5D%2C%22headlines%22%3A%5B%5D%2C%22customHeadlines%22%3A%5B%5D%2C%22customSkills%22%3A%5B%5D%2C%22certs%22%3A%5B%5D%2C%22customLabs%22%3A%7B%221%22%3A%5B%5D%2C%222%22%3A%5B%5D%2C%223%22%3A%5B%5D%2C%224%22%3A%5B%5D%2C%225%22%3A%5B%5D%2C%226%22%3A%5B%5D%7D%7D-->
+<!--MYCC-PORTFOLIO-META:%7B%22v%22%3A3%2C%22github%22%3A%22mycc-russ%22%2C%22name%22%3A%22Russ%20Munisteri%22%2C%22email%22%3A%22russ.munisteri%40mycomputercareer.edu%22%2C%22linkedin%22%3A%22linkedin.com%2Fin%2Fmunruss%22%2C%22resume%22%3A%22%22%2C%22bio%22%3A%22IT%20Student%20passionate%20about%20bridging%20the%20gap%20between%20complex%20technology%20and%20everyday%20users%2C%20currently%20seeking%20an%20entry-level%20IT%20role.%22%2C%22themeIdx%22%3A4%2C%22skills%22%3A%5B%22PC%20Assembly%22%2C%22Computer%20Hardware%22%2C%22Troubleshooting%22%2C%22Virtualization%22%2C%22DHCP%22%2C%22DNS%22%2C%22Risk%20Management%22%2C%22CompTIA%20Security%2B%22%2C%22Microsoft%20Azure%22%5D%2C%22headlines%22%3A%5B%22IT%20Professional%22%2C%22Cybersecurity%20Professional%22%2C%22Help%20Desk%20Specialist%22%2C%22Systems%20Administrator%22%5D%2C%22customHeadlines%22%3A%5B%5D%2C%22customSkills%22%3A%5B%5D%2C%22certs%22%3A%5B%5D%2C%22customLabs%22%3A%7B%221%22%3A%5B%7B%22name%22%3A%22Modify%20a%20Virtual%20Machine%22%2C%22desc%22%3A%22Learned%20how%20to%20modify%20a%20virtual%20machine%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22complete%22%7D%2C%7B%22name%22%3A%22Configure%20Printers%20and%20External%20Devices%22%2C%22desc%22%3A%22Create%20a%20local%20printer%2C%20share%20it%20to%20a%20network%2C%20and%20then%20create%20and%20share%20a%20printer%20to%20a%20domain%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22complete%22%7D%2C%7B%22name%22%3A%22Use%20Operating%20System%20Tools%20and%20Features%22%2C%22desc%22%3A%22Use%20a%20variety%20of%20common%20Windows%20tools%20and%20features%2C%20such%20as%20Task%20Manager%2C%20Command%20Prompt%2C%20Windows%20File%20History%2C%20etc.%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22complete%22%7D%2C%7B%22name%22%3A%22Perform%20Network%20Troubleshooting%22%2C%22desc%22%3A%22Troubleshoot%20various%20network%20communication%20issues%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22complete%22%7D%2C%7B%22name%22%3A%22AWS%20Certified%20Cloud%20Practitioner%22%2C%22desc%22%3A%22Learned%20fundamentals%20of%20specific%20cloud%20services%20will%20be%20explored%20using%20practical%20exercises%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22complete%22%7D%2C%7B%22name%22%3A%22Create%20a%20Basic%20Script%20in%20Windows%20PowerShell%22%2C%22desc%22%3A%22Generate%20reports%20by%20using%20Windows%20PowerShell%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22complete%22%7D%2C%7B%22name%22%3A%22Create%20a%20Basic%20Script%20in%20Windows%20PowerShell%22%2C%22desc%22%3A%22Generate%20reports%20by%20using%20Windows%20PowerShell%22%2C%22link%22%3A%22https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F12Yv8iSXzEGSQlCN0WkjIPqp1vJfGdVIs%2Fview%3Fusp%3Dsharing%22%2C%22status%22%3A%22complete%22%7D%5D%2C%222%22%3A%5B%7B%22name%22%3A%22Generate%20Insights%20from%20Images%20by%20Using%20Azure%20AI%20Vision%20Services%22%2C%22desc%22%3A%22Explore%20how%20to%20generate%20image%20captions%20by%20using%20Azure%20AI%20Vision%20Services%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22complete%22%7D%5D%2C%223%22%3A%5B%5D%2C%224%22%3A%5B%5D%2C%225%22%3A%5B%5D%2C%226%22%3A%5B%5D%7D%7D-->
 
 <div align="center">
 
-<img src="https://github.com/mycc-russ.png" width="150" style="border-radius:50%;border:4px solid #0969da"/>
+<img src="https://github.com/mycc-russ.png" width="150" style="border-radius:50%;border:4px solid #cf222e"/>
 
 # Hi there, I'm Russ Munisteri
 
 **Russ Munisteri**
 
-*ITSA Student*
+*IT Professional*
 
 [![LINKEDIN](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/munruss) [![GITHUB](https://img.shields.io/badge/GITHUB-%40mycc-russ-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mycc-russ) [![EMAIL](https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:russ.munisteri@mycomputercareer.edu)
 
@@ -18,13 +18,19 @@
 
 ## Professional Summary
 
-Motivated and dependable entry level IT candidate with strong problem solving skills and a solid foundation in computer hardware, software, and basic networking. Experienced in helping others fix technical issues and quick to learn new systems and tools. Seeking a help desk or IT support role to provide reliable customer service and keep daily operations running smoothly.
+IT Student passionate about bridging the gap between complex technology and everyday users, currently seeking an entry-level IT role.
 
 ---
 
 ## Skills Learned
 
-*Select skills in the builder to display them here.*
+🖥️ Tech Essentials: ![Computer Hardware](https://img.shields.io/badge/Computer%20Hardware-cf222e?style=flat-square) ![PC Assembly](https://img.shields.io/badge/PC%20Assembly-cf222e?style=flat-square) ![Troubleshooting](https://img.shields.io/badge/Troubleshooting-cf222e?style=flat-square) ![Virtualization](https://img.shields.io/badge/Virtualization-cf222e?style=flat-square)
+
+🌐 Networking & Security: ![DNS](https://img.shields.io/badge/DNS-cf222e?style=flat-square) ![DHCP](https://img.shields.io/badge/DHCP-cf222e?style=flat-square)
+
+🔒 Cybersecurity: ![CompTIA Security+](https://img.shields.io/badge/CompTIA%20Security%2B-cf222e?style=flat-square) ![Risk Management](https://img.shields.io/badge/Risk%20Management-cf222e?style=flat-square)
+
+☁️ Cloud & DevOps: ![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-cf222e?style=flat-square)
 
 ---
 
@@ -33,14 +39,25 @@ Motivated and dependable entry level IT candidate with strong problem solving sk
 <details>
 <summary><strong>Course 1: Networking I</strong></summary>
 
-*No labs added yet.*
+| Lab / Project | Description | Status | Link |
+|---|---|---|---|
+| Modify a Virtual Machine | Learned how to modify a virtual machine | ✅ Complete | — |
+| Configure Printers and External Devices | Create a local printer, share it to a network, and then create and share a printer to a domain | ✅ Complete | — |
+| Use Operating System Tools and Features | Use a variety of common Windows tools and features, such as Task Manager, Command Prompt, Windows File History, etc. | ✅ Complete | — |
+| Perform Network Troubleshooting | Troubleshoot various network communication issues | ✅ Complete | — |
+| AWS Certified Cloud Practitioner | Learned fundamentals of specific cloud services will be explored using practical exercises | ✅ Complete | — |
+| Create a Basic Script in Windows PowerShell | Generate reports by using Windows PowerShell | ✅ Complete | [Open](https://drive.google.com/file/d/12Yv8iSXzEGSQlCN0WkjIPqp1vJfGdVIs/view?usp=sharing) |
+| Configure and Manage Services | Create and filter custom views along with configuring network settings | ✅ Complete | [Open](https://drive.google.com/file/d/1k9kKkHlvOR6TeRSXi8BkleHQOrmDbh2z/view?usp=sharing) |
+
 
 </details>
 
 <details>
 <summary><strong>Course 2: Computer & Security Essentials</strong></summary>
 
-*No labs added yet.*
+| Lab / Project | Description | Status | Link |
+|---|---|---|---|
+| Generate Insights from Images by Using Azure AI Vision Services | Explore how to generate image captions by using Azure AI Vision Services | ✅ Complete | — |
 
 </details>
 
