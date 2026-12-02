@@ -1,39 +1,108 @@
-<!--MYCC-PORTFOLIO-META:%7B%22v%22%3A3%2C%22github%22%3A%22mycc-russ%22%2C%22name%22%3A%22Russ%20Munisteri%22%2C%22email%22%3A%22russ.munisteri%40mycomputercareer.edu%22%2C%22linkedin%22%3A%22linkedin.com%2Fin%2Fmunruss%22%2C%22resume%22%3A%22%22%2C%22bio%22%3A%22IT%20Student%20passionate%20about%20bridging%20the%20gap%20between%20complex%20technology%20and%20everyday%20users%2C%20currently%20seeking%20an%20entry-level%20IT%20role.%22%2C%22themeIdx%22%3A4%2C%22skills%22%3A%5B%22PC%20Assembly%22%2C%22Computer%20Hardware%22%2C%22Troubleshooting%22%2C%22Virtualization%22%2C%22DHCP%22%2C%22DNS%22%2C%22Risk%20Management%22%2C%22CompTIA%20Security%2B%22%2C%22Microsoft%20Azure%22%2C%22AWS%22%2C%22PowerShell%22%5D%2C%22headlines%22%3A%5B%22IT%20Professional%22%2C%22Cybersecurity%20Professional%22%2C%22Help%20Desk%20Specialist%22%2C%22Systems%20Administrator%22%5D%2C%22customHeadlines%22%3A%5B%5D%2C%22customSkills%22%3A%5B%5D%2C%22certs%22%3A%5B%5D%2C%22customLabs%22%3A%7B%221%22%3A%5B%7B%22name%22%3A%22Modify%20a%20Virtual%20Machine%22%2C%22desc%22%3A%22Learned%20how%20to%20modify%20a%20virtual%20machine%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22complete%22%7D%2C%7B%22name%22%3A%22Configure%20Printers%20and%20External%20Devices%22%2C%22desc%22%3A%22Create%20a%20local%20printer%2C%20share%20it%20to%20a%20network%2C%20and%20then%20create%20and%20share%20a%20printer%20to%20a%20domain%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22complete%22%7D%2C%7B%22name%22%3A%22Use%20Operating%20System%20Tools%20and%20Features%22%2C%22desc%22%3A%22Use%20a%20variety%20of%20common%20Windows%20tools%20and%20features%2C%20such%20as%20Task%20Manager%2C%20Command%20Prompt%2C%20Windows%20File%20History%2C%20etc.%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22complete%22%7D%2C%7B%22name%22%3A%22Perform%20Network%20Troubleshooting%22%2C%22desc%22%3A%22Troubleshoot%20various%20network%20communication%20issues%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22complete%22%7D%2C%7B%22name%22%3A%22AWS%20Certified%20Cloud%20Practitioner%22%2C%22desc%22%3A%22Learned%20fundamentals%20of%20specific%20cloud%20services%20will%20be%20explored%20using%20practical%20exercises%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22complete%22%7D%2C%7B%22name%22%3A%22Create%20a%20Basic%20Script%20in%20Windows%20PowerShell%22%2C%22desc%22%3A%22Generate%20reports%20by%20using%20Windows%20PowerShell%22%2C%22link%22%3A%22https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F12Yv8iSXzEGSQlCN0WkjIPqp1vJfGdVIs%2Fview%3Fusp%3Dsharing%22%2C%22status%22%3A%22complete%22%7D%2C%7B%22name%22%3A%22Configure%20and%20Manage%20Services%22%2C%22desc%22%3A%22Create%20and%20filter%20custom%20views%20along%20with%20configuring%20network%20settings%22%2C%22link%22%3A%22https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1k9kKkHlvOR6TeRSXi8BkleHQOrmDbh2z%2Fview%3Fusp%3Dsharing%22%2C%22status%22%3A%22complete%22%7D%5D%2C%222%22%3A%5B%7B%22name%22%3A%22Generate%20Insights%20from%20Images%20by%20Using%20Azure%20AI%20Vision%20Services%22%2C%22desc%22%3A%22Explore%20how%20to%20generate%20image%20captions%20by%20using%20Azure%20AI%20Vision%20Services%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22complete%22%7D%5D%2C%223%22%3A%5B%5D%2C%224%22%3A%5B%5D%2C%225%22%3A%5B%5D%2C%226%22%3A%5B%5D%7D%7D-->
+<div align="center">
 
-![Russ Munisteri](https://github.com/mycc-russ.png)
+# Russ Munisteri, CISSP
 
-# Russ Munisteri
-### Help Desk Specialist · Junior Systems Administrator · Cloud & Security Technician
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Georgia&size=20&pause=1500&color=1A56DB&center=true&vCenter=true&width=500&lines=Lead+Instructor%2C+MyComputerCareer)](https://www.mycomputercareer.edu/)
 
-*Bridging the gap between complex infrastructure and everyday users through PowerShell automation, methodical diagnostics, and multi-cloud administration.*
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/munruss)
-[![GitHub](https://img.shields.io/badge/GitHub-@mycc--russ-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mycc-russ)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:russ.munisteri@mycomputercareer.edu)
-![Availability](https://img.shields.io/badge/Status-Open_to_Entry--Level_IT_Roles-2ea44f?style=for-the-badge)
+</div>
 
 ---
 
-## Value Proposition for Hiring Teams
-
-Resumes list keywords; **this repository provides documented proof of execution.** Advancing through the Information Technology Systems Administrator (ITSA) program at MyComputerCareer, I focus on resolving Tier 1/Tier 2 technical bottlenecks, automating routine reporting, and maintaining secure Windows and cloud environments.
-
-* **Automation & Reporting:** Using Windows PowerShell to automate system data collection and streamline administrative reporting.
-* **Structured Troubleshooting:** Isolating root causes across physical hardware, virtualized guests, DNS/DHCP configurations, and Windows system logs.
-* **Multi-Cloud & Security Minded:** Hands-on lab execution across both **AWS** and **Microsoft Azure**, grounded in **CompTIA Security+** risk management principles.
+> **For students:** This README is both my profile page and a working example of how to build your own. Everything below the next divider is annotated so you can see *why* each section exists, not just *what* it says. Copy the structure, then replace the content with your own.
 
 ---
 
-## Skill Verification Matrix
+## How this page works (read this first)
 
-### Systems Administration & PowerShell Automation
+A GitHub profile README lives in a repository named exactly the same as your username. GitHub automatically displays it at the top of your profile.
 
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white) ![Windows OS](https://img.shields.io/badge/Windows_Administration-0078D6?style=flat-square&logo=windows&logoColor=white) ![Virtualization](https://img.shields.io/badge/Virtualization-cf222e?style=flat-square) ![Computer Hardware](https://img.shields.io/badge/Computer_Hardware-cf222e?style=flat-square) ![PC Assembly](https://img.shields.io/badge/PC_Assembly-cf222e?style=flat-square)
+What makes a good one:
 
-> **Proof of Execution — Automated Service & System State Audit:**
+- **A clear header** — who you are, in one line
+- **A short "about" section** — what you're learning or working on, in plain language
+- **One or two featured projects** — link to something you actually built, with a one-line description of what it does
+- **Nothing you can't back up** — only link to work that's finished enough to show
 
-```powershell
-# Query running services, filter critical states, and export an administrative report
-Get-Service | Where-Object {$_.Status -eq "Stopped" -and $_.StartType -eq "Automatic"} |
-Select-Object Name, DisplayName, Status, StartType |
-Export-Csv -Path "C:\Reports\CriticalStoppedServices.csv" -NoTypeInformation
+That's it. You don't need badges, animations, or a long bio. Clarity beats decoration every time.
+
+---
+
+## About
+
+For more than a decade at MyComputerCareer, I’ve taught Networking I and Computer & Security Essentials (Microsoft Azure AI Fundamentals, AI‑901). I’m dedicated to helping students grow their skills, strengthen their confidence, and achieve meaningful success in the IT industry.
+
+**Know Your Vision --> Defend Your Vision --> Live Your Vision**
+
+---
+
+## Example: A Finished Student-Style Project
+
+This is what a completed, presentable project looks like once you're ready to feature it here.
+
+**Russ' Portal**
+A self-contained study site built for your classes with me. It covers all exam domains with a structured guide, a quick reference card, and interactive practice challenges.
+
+**[View the live site →](https://ai-901.vercel.app/)**
+
+When you reach this stage with your own project, this is the format to follow: one bolded title, one sentence describing what it does, one live link.
+
+---
+
+## Quick Check: Could You Explain This?
+
+A good README often includes a small interactive piece to test understanding, the same way a good study guide does. Try this one.
+
+```mermaid
+flowchart LR
+    A[Laptop] --> S[Switch]
+    B[Desktop] --> S
+    C[Printer] --> S
+    S -->|MAC addresses| S
+    S --> R[Router]
+    R -->|IP addresses| I[Internet]
+    style S fill:#9FE1CB,stroke:#0F6E56,color:#04342C
+    style R fill:#F0997B,stroke:#993C1D,color:#4A1B0C
+    style A fill:#F1EFE8,stroke:#5F5E5A,color:#2C2C2A
+    style B fill:#F1EFE8,stroke:#5F5E5A,color:#2C2C2A
+    style C fill:#F1EFE8,stroke:#5F5E5A,color:#2C2C2A
+    style I fill:#F1EFE8,stroke:#5F5E5A,color:#2C2C2A
+```
+
+A switch connects devices within the same local network and forwards traffic using MAC addresses. A router connects different networks together and forwards traffic using IP addresses.
+
+<details>
+<summary><b>What's the difference between a switch and a router?</b></summary>
+<br>
+If you're staying inside one network, you're switching. If you're crossing between networks, you're routing. The diagram above shows exactly that boundary.
+</details>
+
+<details>
+<summary><b>What does DHCP actually do?</b></summary>
+<br>
+DHCP automatically assigns IP addresses, subnet masks, default gateways, and DNS servers to devices joining a network, so no one has to configure those settings by hand.
+</details>
+
+---
+
+## Live Cybersecurity Threat Map
+
+> **A note on how this works:** GitHub README pages don't run embedded scripts or iframes, so a live map can't update *inside* this page. Instead, this links out to a real, currently-running threat map. This is the same pattern as the "Russ' Portal" project above — a short description, then a live link — and it's the honest way to include "live" data on a static Markdown page.
+
+**Kaspersky Cyberthreat Real-Time Map**
+A live global visualization of ongoing cyberattacks — malicious file detections, intrusion attempts, vulnerability scans, and more — pulled from real sensor data as it happens. Useful for spotting which attack types and regions are most active right now, and for connecting classroom concepts (DDoS, malware, phishing) to real-world traffic.
+
+**[Launch the live map →](https://cybermap.kaspersky.com/)**
+
+<details>
+<summary><b>Why look at a threat map at all?</b></summary>
+<br>
+A threat map won't tell you everything about the security landscape, but it makes an abstract idea concrete: attacks are constant, global, and automated. That context matters when you're learning why controls like firewalls, IDS/IPS, and patch management exist in the first place.
+</details>
+
+---
+
+## Certifications
+
+`CISSP` `SSCP` `SecurityX` `CySA+` `Security+` `CCSK` `Cloud+` `Network+` `A+` `Project+` `Server+` `Cloud Essentials+` `Azure Fundamentals` `ITIL v3` `Lean Six Sigma White Belt`
+
+</div>
