@@ -1,108 +1,96 @@
+<!--MYCC-PORTFOLIO-META:%7B%22v%22%3A3%2C%22github%22%3A%22mycc-russ%22%2C%22name%22%3A%22Russ%20Munisteri%22%2C%22email%22%3A%22russ.munisteri%40mycomputercareer.edu%22%2C%22linkedin%22%3A%22linkedin.com%2Fin%2Fmunruss%22%2C%22resume%22%3A%22%22%2C%22bio%22%3A%22IT%20Student%20passionate%20about%20bridging%20the%20gap%20between%20complex%20technology%20and%20everyday%20users%2C%20currently%20seeking%20an%20entry-level%20IT%20role.%22%2C%22themeIdx%22%3A4%2C%22skills%22%3A%5B%22PC%20Assembly%22%2C%22Computer%20Hardware%22%2C%22Troubleshooting%22%2C%22Virtualization%22%2C%22DHCP%22%2C%22DNS%22%2C%22Risk%20Management%22%2C%22CompTIA%20Security%2B%22%2C%22Microsoft%20Azure%22%5D%2C%22headlines%22%3A%5B%22IT%20Professional%22%2C%22Cybersecurity%20Professional%22%2C%22Help%20Desk%20Specialist%22%2C%22Systems%20Administrator%22%5D%2C%22customHeadlines%22%3A%5B%5D%2C%22customSkills%22%3A%5B%5D%2C%22certs%22%3A%5B%5D%2C%22customLabs%22%3A%7B%221%22%3A%5B%7B%22name%22%3A%22Modify%20a%20Virtual%20Machine%22%2C%22desc%22%3A%22Learned%20how%20to%20modify%20a%20virtual%20machine%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22complete%22%7D%2C%7B%22name%22%3A%22Configure%20Printers%20and%20External%20Devices%22%2C%22desc%22%3A%22Create%20a%20local%20printer%2C%20share%20it%20to%20a%20network%2C%20and%20then%20create%20and%20share%20a%20printer%20to%20a%20domain%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22complete%22%7D%2C%7B%22name%22%3A%22Use%20Operating%20System%20Tools%20and%20Features%22%2C%22desc%22%3A%22Use%20a%20variety%20of%20common%20Windows%20tools%20and%20features%2C%20such%20as%20Task%20Manager%2C%20Command%20Prompt%2C%20Windows%20File%20History%2C%20etc.%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22complete%22%7D%2C%7B%22name%22%3A%22Perform%20Network%20Troubleshooting%22%2C%22desc%22%3A%22Troubleshoot%20various%20network%20communication%20issues%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22complete%22%7D%2C%7B%22name%22%3A%22AWS%20Certified%20Cloud%20Practitioner%22%2C%22desc%22%3A%22Learned%20fundamentals%20of%20specific%20cloud%20services%20will%20be%20explored%20using%20practical%20exercises%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22complete%22%7D%2C%7B%22name%22%3A%22Create%20a%20Basic%20Script%20in%20Windows%20PowerShell%22%2C%22desc%22%3A%22Generate%20reports%20by%20using%20Windows%20PowerShell%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22complete%22%7D%2C%7B%22name%22%3A%22Create%20a%20Basic%20Script%20in%20Windows%20PowerShell%22%2C%22desc%22%3A%22Generate%20reports%20by%20using%20Windows%20PowerShell%22%2C%22link%22%3A%22https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F12Yv8iSXzEGSQlCN0WkjIPqp1vJfGdVIs%2Fview%3Fusp%3Dsharing%22%2C%22status%22%3A%22complete%22%7D%5D%2C%222%22%3A%5B%7B%22name%22%3A%22Generate%20Insights%20from%20Images%20by%20Using%20Azure%20AI%20Vision%20Services%22%2C%22desc%22%3A%22Explore%20how%20to%20generate%20image%20captions%20by%20using%20Azure%20AI%20Vision%20Services%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22complete%22%7D%5D%2C%223%22%3A%5B%5D%2C%224%22%3A%5B%5D%2C%225%22%3A%5B%5D%2C%226%22%3A%5B%5D%7D%7D-->
+
 <div align="center">
 
-# Russ Munisteri, CISSP
+<img src="https://github.com/mycc-russ.png" width="150" style="border-radius:50%;border:4px solid #cf222e"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Georgia&size=20&pause=1500&color=1A56DB&center=true&vCenter=true&width=500&lines=Lead+Instructor%2C+MyComputerCareer)](https://www.mycomputercareer.edu/)
+# Hi there, I'm Russ Munisteri
+
+**Russ Munisteri**
+
+*IT Professional*
+
+[![LINKEDIN](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/munruss) [![GITHUB](https://img.shields.io/badge/GITHUB-%40mycc-russ-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mycc-russ) [![EMAIL](https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:russ.munisteri@mycomputercareer.edu)
 
 </div>
 
 ---
 
-> **For students:** This README is both my profile page and a working example of how to build your own. Everything below the next divider is annotated so you can see *why* each section exists, not just *what* it says. Copy the structure, then replace the content with your own.
+## Professional Summary
+
+IT Student passionate about bridging the gap between complex technology and everyday users, currently seeking an entry-level IT role.
 
 ---
 
-## How this page works (read this first)
+## Skills Learned
 
-A GitHub profile README lives in a repository named exactly the same as your username. GitHub automatically displays it at the top of your profile.
+🖥️ Tech Essentials: ![Computer Hardware](https://img.shields.io/badge/Computer%20Hardware-cf222e?style=flat-square) ![PC Assembly](https://img.shields.io/badge/PC%20Assembly-cf222e?style=flat-square) ![Troubleshooting](https://img.shields.io/badge/Troubleshooting-cf222e?style=flat-square) ![Virtualization](https://img.shields.io/badge/Virtualization-cf222e?style=flat-square)
 
-What makes a good one:
+🌐 Networking & Security: ![DNS](https://img.shields.io/badge/DNS-cf222e?style=flat-square) ![DHCP](https://img.shields.io/badge/DHCP-cf222e?style=flat-square)
 
-- **A clear header** — who you are, in one line
-- **A short "about" section** — what you're learning or working on, in plain language
-- **One or two featured projects** — link to something you actually built, with a one-line description of what it does
-- **Nothing you can't back up** — only link to work that's finished enough to show
+🔒 Cybersecurity: ![CompTIA Security+](https://img.shields.io/badge/CompTIA%20Security%2B-cf222e?style=flat-square) ![Risk Management](https://img.shields.io/badge/Risk%20Management-cf222e?style=flat-square)
 
-That's it. You don't need badges, animations, or a long bio. Clarity beats decoration every time.
+☁️ Cloud & DevOps: ![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-cf222e?style=flat-square)
 
 ---
 
-## About
-
-For more than a decade at MyComputerCareer, I’ve taught Networking I and Computer & Security Essentials (Microsoft Azure AI Fundamentals, AI‑901). I’m dedicated to helping students grow their skills, strengthen their confidence, and achieve meaningful success in the IT industry.
-
-**Know Your Vision --> Defend Your Vision --> Live Your Vision**
-
----
-
-## Example: A Finished Student-Style Project
-
-This is what a completed, presentable project looks like once you're ready to feature it here.
-
-**Russ' Portal**
-A self-contained study site built for your classes with me. It covers all exam domains with a structured guide, a quick reference card, and interactive practice challenges.
-
-**[View the live site →](https://ai-901.vercel.app/)**
-
-When you reach this stage with your own project, this is the format to follow: one bolded title, one sentence describing what it does, one live link.
-
----
-
-## Quick Check: Could You Explain This?
-
-A good README often includes a small interactive piece to test understanding, the same way a good study guide does. Try this one.
-
-```mermaid
-flowchart LR
-    A[Laptop] --> S[Switch]
-    B[Desktop] --> S
-    C[Printer] --> S
-    S -->|MAC addresses| S
-    S --> R[Router]
-    R -->|IP addresses| I[Internet]
-    style S fill:#9FE1CB,stroke:#0F6E56,color:#04342C
-    style R fill:#F0997B,stroke:#993C1D,color:#4A1B0C
-    style A fill:#F1EFE8,stroke:#5F5E5A,color:#2C2C2A
-    style B fill:#F1EFE8,stroke:#5F5E5A,color:#2C2C2A
-    style C fill:#F1EFE8,stroke:#5F5E5A,color:#2C2C2A
-    style I fill:#F1EFE8,stroke:#5F5E5A,color:#2C2C2A
-```
-
-A switch connects devices within the same local network and forwards traffic using MAC addresses. A router connects different networks together and forwards traffic using IP addresses.
+## Course Portfolio
 
 <details>
-<summary><b>What's the difference between a switch and a router?</b></summary>
-<br>
-If you're staying inside one network, you're switching. If you're crossing between networks, you're routing. The diagram above shows exactly that boundary.
+<summary><strong>Course 1: Networking I</strong></summary>
+
+| Lab / Project | Description | Status | Link |
+|---|---|---|---|
+| Modify a Virtual Machine | Learned how to modify a virtual machine | ✅ Complete | — |
+| Configure Printers and External Devices | Create a local printer, share it to a network, and then create and share a printer to a domain | ✅ Complete | — |
+| Use Operating System Tools and Features | Use a variety of common Windows tools and features, such as Task Manager, Command Prompt, Windows File History, etc. | ✅ Complete | — |
+| Perform Network Troubleshooting | Troubleshoot various network communication issues | ✅ Complete | — |
+| AWS Certified Cloud Practitioner | Learned fundamentals of specific cloud services will be explored using practical exercises | ✅ Complete | — |
+| Create a Basic Script in Windows PowerShell | Generate reports by using Windows PowerShell | ✅ Complete | [Open](https://drive.google.com/file/d/12Yv8iSXzEGSQlCN0WkjIPqp1vJfGdVIs/view?usp=sharing) |
+| Configure and Manage Services | Create and filter custom views along with configuring network settings | ✅ Complete | [Open](https://drive.google.com/file/d/1k9kKkHlvOR6TeRSXi8BkleHQOrmDbh2z/view?usp=sharing) |
+
+
 </details>
 
 <details>
-<summary><b>What does DHCP actually do?</b></summary>
-<br>
-DHCP automatically assigns IP addresses, subnet masks, default gateways, and DNS servers to devices joining a network, so no one has to configure those settings by hand.
+<summary><strong>Course 2: Computer & Security Essentials</strong></summary>
+
+| Lab / Project | Description | Status | Link |
+|---|---|---|---|
+| Generate Insights from Images by Using Azure AI Vision Services | Explore how to generate image captions by using Azure AI Vision Services | ✅ Complete | — |
+
 </details>
 
----
+<details>
+<summary><strong>Course 3: Operating Systems I</strong></summary>
 
-## Live Cybersecurity Threat Map
+*No labs added yet.*
 
-> **A note on how this works:** GitHub README pages don't run embedded scripts or iframes, so a live map can't update *inside* this page. Instead, this links out to a real, currently-running threat map. This is the same pattern as the "Russ' Portal" project above — a short description, then a live link — and it's the honest way to include "live" data on a static Markdown page.
-
-**Kaspersky Cyberthreat Real-Time Map**
-A live global visualization of ongoing cyberattacks — malicious file detections, intrusion attempts, vulnerability scans, and more — pulled from real sensor data as it happens. Useful for spotting which attack types and regions are most active right now, and for connecting classroom concepts (DDoS, malware, phishing) to real-world traffic.
-
-**[Launch the live map →](https://cybermap.kaspersky.com/)**
+</details>
 
 <details>
-<summary><b>Why look at a threat map at all?</b></summary>
-<br>
-A threat map won't tell you everything about the security landscape, but it makes an abstract idea concrete: attacks are constant, global, and automated. That context matters when you're learning why controls like firewalls, IDS/IPS, and patch management exist in the first place.
+<summary><strong>Course 4: Security I</strong></summary>
+
+*No labs added yet.*
+
+</details>
+
+<details>
+<summary><strong>Course 5: Server I</strong></summary>
+
+*No labs added yet.*
+
+</details>
+
+<details>
+<summary><strong>Course 6: Networking & Security I</strong></summary>
+
+*No labs added yet.*
+
 </details>
 
 ---
 
-## Certifications
-
-`CISSP` `SSCP` `SecurityX` `CySA+` `Security+` `CCSK` `Cloud+` `Network+` `A+` `Project+` `Server+` `Cloud Essentials+` `Azure Fundamentals` `ITIL v3` `Lean Six Sigma White Belt`
-
+<div align="center">
+<sub>Built with the <a href="https://mycceducation.azurewebsites.net">MyComputer Career Digital Portfolio Builder</a> · ITSA Program</sub>
 </div>
