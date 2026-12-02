@@ -28,45 +28,19 @@ Resumes list keywords; **this repository provides documented proof of execution.
 
 ---
 
-## Technical Stack
+## Interactive Skill Verification Matrix
 
-| Domain | Verified Tools & Competencies |
-| :--- | :--- |
-| **Systems & Automation** | ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white) ![Windows OS](https://img.shields.io/badge/Windows_Administration-0078D6?style=flat-square&logo=windows&logoColor=white) ![Virtualization](https://img.shields.io/badge/Virtualization-cf222e?style=flat-square) ![Computer Hardware](https://img.shields.io/badge/Computer_Hardware-cf222e?style=flat-square) ![PC Assembly](https://img.shields.io/badge/PC_Assembly-cf222e?style=flat-square) |
-| **Networking** | ![DNS](https://img.shields.io/badge/DNS-1f6feb?style=flat-square) ![DHCP](https://img.shields.io/badge/DHCP-1f6feb?style=flat-square) ![Troubleshooting](https://img.shields.io/badge/Network_Diagnostics-1f6feb?style=flat-square) ![Print Servers](https://img.shields.io/badge/Domain_Print_Sharing-1f6feb?style=flat-square) |
-| **Cloud & Security** | ![AWS](https://img.shields.io/badge/AWS_Cloud-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![CompTIA Security+](https://img.shields.io/badge/CompTIA_Security+-C8202F?style=flat-square) ![Risk Management](https://img.shields.io/badge/Risk_Management-C8202F?style=flat-square) |
+> **Interactive Guide:** Click any domain below to inspect real CLI commands, scripts, and diagnostic workflows used to verify these skills.
 
----
+<details>
+<summary><strong>[ + ] Systems Administration & PowerShell Automation</strong> — <em>PowerShell · Windows OS · Virtualization · Hardware</em></summary>
+<br>
 
-## Documented Labs & Hands-On Execution
+**Badges:** ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white) ![Windows OS](https://img.shields.io/badge/Windows_Administration-0078D6?style=flat-square&logo=windows&logoColor=white) ![Virtualization](https://img.shields.io/badge/Virtualization-cf222e?style=flat-square) ![Computer Hardware](https://img.shields.io/badge/Computer_Hardware-cf222e?style=flat-square) ![PC Assembly](https://img.shields.io/badge/PC_Assembly-cf222e?style=flat-square)
 
-> **Note for Reviewers:** Labs marked with a **View Report** badge link directly to step-by-step documentation and verification outputs.
-
-### Systems, Networking & Automation *(Networking I)*
-
-| Lab / Technical Deliverable | Execution & Operational Impact | Core Skills | Documentation |
-| :--- | :--- | :--- | :--- |
-| **Windows PowerShell Reporting Script** | Authored and executed a PowerShell script to query system states and generate structured administrative reports. | `PowerShell` `Automation` | [![View Report](https://img.shields.io/badge/View_Report-2ea44f?style=flat-square)](https://drive.google.com/file/d/12Yv8iSXzEGSQlCN0WkjIPqp1vJfGdVIs/view?usp=sharing) |
-| **Windows Services & Log Filtering** | Configured system services, modified network interface settings, and built custom Event Viewer views to isolate critical system logs. | `Event Viewer` `Services` `Networking` | [![View Report](https://img.shields.io/badge/View_Report-2ea44f?style=flat-square)](https://drive.google.com/file/d/1k9kKkHlvOR6TeRSXi8BkleHQOrmDbh2z/view?usp=sharing) |
-| **Network Communication Troubleshooting** | Diagnosed and resolved simulated connectivity outages by isolating IP conflicts, DNS resolution errors, and DHCP lease failures. | `DNS` `DHCP` `CLI Diagnostics` | `Completed` |
-| **Enterprise & Domain Printer Deployment** | Provisioned local print queues, configured network sharing, and deployed domain-level printer access for multi-user environments. | `Active Directory` `Print Management` | `Completed` |
-| **Windows OS Diagnostics & Recovery** | Leveraged Task Manager, Command Prompt, and Windows File History to audit resource bottlenecks, manage processes, and recover user files. | `Windows CLI` `System Recovery` | `Completed` |
-| **Virtual Machine Provisioning** | Reconfigured VM hardware allocations (vCPU, RAM, virtual disks, and network adapters) to optimize guest OS performance. | `Hypervisors` `Virtual Hardware` | `Completed` |
-
-### Cloud & AI Infrastructure *(Networking I & Security Essentials)*
-
-| Lab / Technical Deliverable | Execution & Operational Impact | Core Skills | Documentation |
-| :--- | :--- | :--- | :--- |
-| **AWS Cloud Practitioner Exercises** | Deployed and configured foundational AWS cloud services through hands-on architectural and operational exercises. | `AWS` `Cloud Fundamentals` | `Completed` |
-| **Azure AI Vision Deployment** | Provisioned Microsoft Azure AI Vision services to ingest image inputs and programmatically generate automated metadata captions. | `Microsoft Azure` `Cloud APIs` | `Completed` |
-
----
-
-<div align="center">
-
-**Ready to discuss how I can support your IT team?**  
-[Message me on LinkedIn](https://linkedin.com/in/munruss) · [Email Me](mailto:russ.munisteri@mycomputercareer.edu)
-
-<sub>Maintained via the <a href="https://mycceducation.azurewebsites.net">MyComputer Career Digital Portfolio Builder</a> · ITSA Program</sub>
-
-</div>
+**Proof of Execution — Automated Service & System State Audit:**
+```powershell
+# Query running services, filter critical states, and export an administrative report
+Get-Service | Where-Object {$_.Status -eq "Stopped" -and $_.StartType -eq "Automatic"} |
+Select-Object Name, DisplayName, Status, StartType |
+Export-Csv -Path "C:\Reports\CriticalStoppedServices.csv" -NoTypeInformation
