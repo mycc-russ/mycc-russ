@@ -18,7 +18,7 @@
 
 ---
 
-## 🎯 Value Proposition for Hiring Teams
+## Value Proposition for Hiring Teams
 
 Resumes list keywords; **this repository provides documented proof of execution.** Advancing through the Information Technology Systems Administrator (ITSA) program at MyComputerCareer, I focus on resolving Tier 1/Tier 2 technical bottlenecks, automating routine reporting, and maintaining secure Windows and cloud environments.
 
@@ -28,7 +28,7 @@ Resumes list keywords; **this repository provides documented proof of execution.
 
 ---
 
-## 🛠️ Technical Stack
+## Technical Stack
 
 | Domain | Verified Tools & Competencies |
 | :--- | :--- |
@@ -38,22 +38,22 @@ Resumes list keywords; **this repository provides documented proof of execution.
 
 ---
 
-## 🧪 Documented Labs & Hands-On Execution
+## Documented Labs & Hands-On Execution
 
-> **Tip for Reviewers:** Labs marked with a **📄 View Report** badge link directly to step-by-step documentation and verification outputs.
+> **Note for Reviewers:** Labs marked with a **View Report** badge link directly to step-by-step documentation and verification outputs.
 
-### 🌐 Systems, Networking & Automation *(Networking I)*
+### Systems, Networking & Automation *(Networking I)*
 
 | Lab / Technical Deliverable | Execution & Operational Impact | Core Skills | Documentation |
 | :--- | :--- | :--- | :--- |
-| **Windows PowerShell Reporting Script** | Authored and executed a PowerShell script to query system states and generate structured administrative reports. | `PowerShell` `Automation` | [![View Report](https://img.shields.io/badge/📄_View_Report-2ea44f?style=flat-square)](https://drive.google.com/file/d/12Yv8iSXzEGSQlCN0WkjIPqp1vJfGdVIs/view?usp=sharing) |
-| **Windows Services & Log Filtering** | Configured system services, modified network interface settings, and built custom Event Viewer views to isolate critical system logs. | `Event Viewer` `Services` `Networking` | [![View Report](https://img.shields.io/badge/📄_View_Report-2ea44f?style=flat-square)](https://drive.google.com/file/d/1k9kKkHlvOR6TeRSXi8BkleHQOrmDbh2z/view?usp=sharing) |
+| **Windows PowerShell Reporting Script** | Authored and executed a PowerShell script to query system states and generate structured administrative reports. | `PowerShell` `Automation` | [![View Report](https://img.shields.io/badge/View_Report-2ea44f?style=flat-square)](https://drive.google.com/file/d/12Yv8iSXzEGSQlCN0WkjIPqp1vJfGdVIs/view?usp=sharing) |
+| **Windows Services & Log Filtering** | Configured system services, modified network interface settings, and built custom Event Viewer views to isolate critical system logs. | `Event Viewer` `Services` `Networking` | [![View Report](https://img.shields.io/badge/View_Report-2ea44f?style=flat-square)](https://drive.google.com/file/d/1k9kKkHlvOR6TeRSXi8BkleHQOrmDbh2z/view?usp=sharing) |
 | **Network Communication Troubleshooting** | Diagnosed and resolved simulated connectivity outages by isolating IP conflicts, DNS resolution errors, and DHCP lease failures. | `DNS` `DHCP` `CLI Diagnostics` | `Completed` |
 | **Enterprise & Domain Printer Deployment** | Provisioned local print queues, configured network sharing, and deployed domain-level printer access for multi-user environments. | `Active Directory` `Print Management` | `Completed` |
 | **Windows OS Diagnostics & Recovery** | Leveraged Task Manager, Command Prompt, and Windows File History to audit resource bottlenecks, manage processes, and recover user files. | `Windows CLI` `System Recovery` | `Completed` |
 | **Virtual Machine Provisioning** | Reconfigured VM hardware allocations (vCPU, RAM, virtual disks, and network adapters) to optimize guest OS performance. | `Hypervisors` `Virtual Hardware` | `Completed` |
 
-### ☁️ Cloud & AI Infrastructure *(Networking I & Security Essentials)*
+### Cloud & AI Infrastructure *(Networking I & Security Essentials)*
 
 | Lab / Technical Deliverable | Execution & Operational Impact | Core Skills | Documentation |
 | :--- | :--- | :--- | :--- |
