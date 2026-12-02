@@ -1,8 +1,6 @@
 <!--MYCC-PORTFOLIO-META:%7B%22v%22%3A3%2C%22github%22%3A%22mycc-russ%22%2C%22name%22%3A%22Russ%20Munisteri%22%2C%22email%22%3A%22russ.munisteri%40mycomputercareer.edu%22%2C%22linkedin%22%3A%22linkedin.com%2Fin%2Fmunruss%22%2C%22resume%22%3A%22%22%2C%22bio%22%3A%22IT%20Student%20passionate%20about%20bridging%20the%20gap%20between%20complex%20technology%20and%20everyday%20users%2C%20currently%20seeking%20an%20entry-level%20IT%20role.%22%2C%22themeIdx%22%3A4%2C%22skills%22%3A%5B%22PC%20Assembly%22%2C%22Computer%20Hardware%22%2C%22Troubleshooting%22%2C%22Virtualization%22%2C%22DHCP%22%2C%22DNS%22%2C%22Risk%20Management%22%2C%22CompTIA%20Security%2B%22%2C%22Microsoft%20Azure%22%2C%22AWS%22%2C%22PowerShell%22%5D%2C%22headlines%22%3A%5B%22IT%20Professional%22%2C%22Cybersecurity%20Professional%22%2C%22Help%20Desk%20Specialist%22%2C%22Systems%20Administrator%22%5D%2C%22customHeadlines%22%3A%5B%5D%2C%22customSkills%22%3A%5B%5D%2C%22certs%22%3A%5B%5D%2C%22customLabs%22%3A%7B%221%22%3A%5B%7B%22name%22%3A%22Modify%20a%20Virtual%20Machine%22%2C%22desc%22%3A%22Learned%20how%20to%20modify%20a%20virtual%20machine%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22complete%22%7D%2C%7B%22name%22%3A%22Configure%20Printers%20and%20External%20Devices%22%2C%22desc%22%3A%22Create%20a%20local%20printer%2C%20share%20it%20to%20a%20network%2C%20and%20then%20create%20and%20share%20a%20printer%20to%20a%20domain%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22complete%22%7D%2C%7B%22name%22%3A%22Use%20Operating%20System%20Tools%20and%20Features%22%2C%22desc%22%3A%22Use%20a%20variety%20of%20common%20Windows%20tools%20and%20features%2C%20such%20as%20Task%20Manager%2C%20Command%20Prompt%2C%20Windows%20File%20History%2C%20etc.%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22complete%22%7D%2C%7B%22name%22%3A%22Perform%20Network%20Troubleshooting%22%2C%22desc%22%3A%22Troubleshoot%20various%20network%20communication%20issues%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22complete%22%7D%2C%7B%22name%22%3A%22AWS%20Certified%20Cloud%20Practitioner%22%2C%22desc%22%3A%22Learned%20fundamentals%20of%20specific%20cloud%20services%20will%20be%20explored%20using%20practical%20exercises%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22complete%22%7D%2C%7B%22name%22%3A%22Create%20a%20Basic%20Script%20in%20Windows%20PowerShell%22%2C%22desc%22%3A%22Generate%20reports%20by%20using%20Windows%20PowerShell%22%2C%22link%22%3A%22https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F12Yv8iSXzEGSQlCN0WkjIPqp1vJfGdVIs%2Fview%3Fusp%3Dsharing%22%2C%22status%22%3A%22complete%22%7D%2C%7B%22name%22%3A%22Configure%20and%20Manage%20Services%22%2C%22desc%22%3A%22Create%20and%20filter%20custom%20views%20along%20with%20configuring%20network%20settings%22%2C%22link%22%3A%22https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1k9kKkHlvOR6TeRSXi8BkleHQOrmDbh2z%2Fview%3Fusp%3Dsharing%22%2C%22status%22%3A%22complete%22%7D%5D%2C%222%22%3A%5B%7B%22name%22%3A%22Generate%20Insights%20from%20Images%20by%20Using%20Azure%20AI%20Vision%20Services%22%2C%22desc%22%3A%22Explore%20how%20to%20generate%20image%20captions%20by%20using%20Azure%20AI%20Vision%20Services%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22complete%22%7D%5D%2C%223%22%3A%5B%5D%2C%224%22%3A%5B%5D%2C%225%22%3A%5B%5D%2C%226%22%3A%5B%5D%7D%7D-->
 
-<div align="center">
-
-<img src="https://github.com/mycc-russ.png" width="140" style="border-radius:50%;border:4px solid #cf222e" alt="Russ Munisteri"/>
+![Russ Munisteri](https://github.com/mycc-russ.png)
 
 # Russ Munisteri
 ### Help Desk Specialist · Junior Systems Administrator · Cloud & Security Technician
@@ -12,9 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/munruss)
 [![GitHub](https://img.shields.io/badge/GitHub-@mycc--russ-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mycc-russ)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:russ.munisteri@mycomputercareer.edu)
-[![Availability](https://img.shields.io/badge/Status-Open_to_Entry--Level_IT_Roles-2ea44f?style=for-the-badge)](#)
-
-</div>
+![Availability](https://img.shields.io/badge/Status-Open_to_Entry--Level_IT_Roles-2ea44f?style=for-the-badge)
 
 ---
 
@@ -28,17 +24,14 @@ Resumes list keywords; **this repository provides documented proof of execution.
 
 ---
 
-## Interactive Skill Verification Matrix
+## Skill Verification Matrix
 
-> **Interactive Guide:** Click any domain below to inspect real CLI commands, scripts, and diagnostic workflows used to verify these skills.
+### Systems Administration & PowerShell Automation
 
-<details>
-<summary><strong>[ + ] Systems Administration & PowerShell Automation</strong> — <em>PowerShell · Windows OS · Virtualization · Hardware</em></summary>
-<br>
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white) ![Windows OS](https://img.shields.io/badge/Windows_Administration-0078D6?style=flat-square&logo=windows&logoColor=white) ![Virtualization](https://img.shields.io/badge/Virtualization-cf222e?style=flat-square) ![Computer Hardware](https://img.shields.io/badge/Computer_Hardware-cf222e?style=flat-square) ![PC Assembly](https://img.shields.io/badge/PC_Assembly-cf222e?style=flat-square)
 
-**Badges:** ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white) ![Windows OS](https://img.shields.io/badge/Windows_Administration-0078D6?style=flat-square&logo=windows&logoColor=white) ![Virtualization](https://img.shields.io/badge/Virtualization-cf222e?style=flat-square) ![Computer Hardware](https://img.shields.io/badge/Computer_Hardware-cf222e?style=flat-square) ![PC Assembly](https://img.shields.io/badge/PC_Assembly-cf222e?style=flat-square)
+> **Proof of Execution — Automated Service & System State Audit:**
 
-**Proof of Execution — Automated Service & System State Audit:**
 ```powershell
 # Query running services, filter critical states, and export an administrative report
 Get-Service | Where-Object {$_.Status -eq "Stopped" -and $_.StartType -eq "Automatic"} |
